@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="indigo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priya Prafulla | Full Stack Java Developer & Software Developer</title>
+  <meta name="description" content="Portfolio of Priya Prafulla, Full Stack Java Developer and Computer Science Engineer. Specializing in Java, Spring, MySQL, and modern web applications.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Background Elements -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+  <div class="particle-container" id="particleContainer"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="navLogo">Priya<span>.P</span></a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#about"><i class="fa-solid fa-user"></i> About</a>
+        <a href="#skills"><i class="fa-solid fa-code"></i> Skills</a>
+        <a href="#experience"><i class="fa-solid fa-briefcase"></i> Experience</a>
+        <a href="#projects"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+        <a href="#gallery"><i class="fa-solid fa-images"></i> Gallery</a>
+        <a href="#achievements"><i class="fa-solid fa-trophy"></i> Awards</a>
+        <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggle" title="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="customizer-open-btn" id="customizerOpen" title="Customize Portfolio">
+          <i class="fa-solid fa-sliders"></i> <span>Customize</span>
+        </button>
+        <button class="menu-toggle-btn" id="menuToggle" aria-label="Toggle Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="badge-container">
+            <span class="badge" id="heroBadge"><i class="fa-solid fa-circle-dot animate-pulse"></i> Open For Opportunities</span>
+          </div>
+          <h1 class="hero-title">Hi, I'm <span class="text-gradient" id="heroName">Priya Prafulla</span></h1>
+          <h2 class="hero-subtitle">
+            I am a <span class="typing-text" id="heroTitle">Full Stack Java Developer</span>
+          </h2>
+          <p class="hero-description" id="heroDesc">
+            Building end-to-end, high-performance web applications with robust backend foundations and beautiful, modern frontends. Specializing in Java, Spring, and database design.
+          </p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-arrow-down"></i> View My Work</a>
+            <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+          </div>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/priya-prafulla-5933bb329" target="_blank" class="social-link" id="heroLinkedin" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/priyaprafullaf" target="_blank" class="social-link" id="heroGithub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:priyaprafulla31@gmail.com" class="social-link" id="heroEmail" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+919019975051" class="social-link" id="heroPhone" title="Call Me"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-frame">
+            <div class="profile-glow"></div>
+            <div class="profile-image-container" id="profileImageWrapper">
+              <img src="" alt="Priya Prafulla Profile" id="profileImage" class="profile-img">
+              <div class="profile-overlay">
+                <label for="profileUpload" class="profile-upload-label">
+                  <i class="fa-solid fa-camera"></i>
+                  <span>Change Photo</span>
+                </label>
+                <input type="file" id="profileUpload" accept="image/*" style="display: none;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="section-container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text-card glass-card">
+            <div class="card-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+            <h3>Professional Summary</h3>
+            <p id="aboutBio">
+              Entry-level Full Stack Java Developer with practical experience building end-to-end web applications using Core Java, Spring, Servlets, MySQL, HTML, CSS, and JavaScript. Recognized among the Top 10 teams in RBIH’s “100 Fintech Entrepreneurs in 100 Days” program for Rupiwize, a smart auto-saving fintech prototype that addressed Gen Z saving challenges. Strong interest in backend engineering, database design, REST API development, MVC architecture, OOP, and version-controlled application development with a focus on user-centric solutions.
+            </p>
+          </div>
+
+          <div class="about-metrics">
+            <div class="metric-card glass-card">
+              <div class="metric-num text-gradient" id="metricEducation">B.E</div>
+              <div class="metric-label">Comp. Science & Eng.</div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-num text-gradient" id="metricCgpa">8.5</div>
+              <div class="metric-label">CGPA Out of 10</div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-num text-gradient" id="metricProjects">3+</div>
+              <div class="metric-label">Featured Projects</div>
+            </div>
+            <div class="metric-card glass-card">
+              <div class="metric-num text-gradient" id="metricRank">Top 10</div>
+              <div class="metric-label">RBIH Fintech Program</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="soft-skills-container">
+          <h3 class="subsection-title">Soft Skills</h3>
+          <div class="soft-skills-grid" id="softSkillsGrid">
+            <!-- Dynamic Inject -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="section-container">
+        <h2 class="section-title">Technical Expertise</h2>
+        <p class="section-subtitle">Proficiencies in modern programming languages, backend frameworks, databases, and design workflows.</p>
+        
+        <div class="skills-grid" id="skillsContainer">
+          <!-- Dynamic Inject -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="experience-section">
+      <div class="section-container">
+        <h2 class="section-title">Journey & Education</h2>
+        <div class="timeline-container">
+          <div class="timeline-header">
+            <button class="timeline-tab active" data-target="exp-timeline"><i class="fa-solid fa-briefcase"></i> Experience</button>
+            <button class="timeline-tab" data-target="edu-timeline"><i class="fa-solid fa-graduation-cap"></i> Education</button>
+          </div>
+
+          <!-- Experience Timeline -->
+          <div class="timeline-content active" id="exp-timeline">
+            <!-- Dynamic Inject -->
+          </div>
+
+          <!-- Education Timeline -->
+          <div class="timeline-content" id="edu-timeline">
+            <!-- Dynamic Inject -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="section-container">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A collection of academic, prototype, and personal development projects that demonstrate end-to-end integration.</p>
+        
+        <div class="projects-grid" id="projectsContainer">
+          <!-- Dynamic Inject -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+      <div class="section-container">
+        <h2 class="section-title">Visual Gallery</h2>
+        <p class="section-subtitle">Explore visual logs, project snapshots, and certificates. You can add your own images with custom captions dynamically.</p>
+        
+        <div class="gallery-actions">
+          <button class="btn btn-primary" id="galleryAddBtn"><i class="fa-solid fa-plus"></i> Add New Image</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryContainer">
+          <!-- Dynamic Inject -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-section">
+      <div class="section-container">
+        <h2 class="section-title">Achievements & Certifications</h2>
+        <div class="achievements-grid-wrapper">
+          <div class="achievements-column">
+            <h3><i class="fa-solid fa-award"></i> Awards & Key Milestones</h3>
+            <div class="achievements-list" id="achievementsList">
+              <!-- Dynamic Inject -->
+            </div>
+          </div>
+          <div class="achievements-column">
+            <h3><i class="fa-solid fa-file-signature"></i> Professional Certifications</h3>
+            <div class="certifications-list" id="certificationsList">
+              <!-- Dynamic Inject -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="section-container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid">
+          <div class="contact-info glass-card">
+            <h3>Contact Information</h3>
+            <p>Feel free to reach out to discuss job roles, collaborative ventures, or technical queries.</p>
+            
+            <div class="info-items">
+              <a href="mailto:priyaprafulla31@gmail.com" class="info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <h4>Email</h4>
+                  <p id="contactEmail">priyaprafulla31@gmail.com</p>
+                </div>
+              </a>
+              <a href="tel:+919019975051" class="info-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <h4>Phone</h4>
+                  <p id="contactPhone">+91 90199 75051</p>
+                </div>
+              </a>
+              <div class="info-item">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <div>
+                  <h4>Location</h4>
+                  <p id="contactLocation">Ramanagara, Karnataka 562159</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-circles">
+              <a href="https://linkedin.com/in/priya-prafulla-5933bb329" target="_blank" id="contactLinkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://github.com/priyaprafullaf" target="_blank" id="contactGithub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+
+          <div class="contact-form-container glass-card">
+            <form id="contactForm" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="formName">Name</label>
+                  <input type="text" id="formName" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                  <label for="formEmail">Email</label>
+                  <input type="email" id="formEmail" placeholder="Your Email" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="formSubject">Subject</label>
+                <input type="text" id="formSubject" placeholder="Inquiry Subject" required>
+              </div>
+              <div class="form-group">
+                <label for="formMessage">Message</label>
+                <textarea id="formMessage" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 <span id="footerName">Priya Prafulla</span>. All Rights Reserved.</p>
+      <p class="footer-subtext">Crafted with modern responsive layouts and dynamic styling customization.</p>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS & CONTROL PANELS ================= -->
+
+  <!-- Visual Customizer Sidebar Panel -->
+  <div class="customizer-panel" id="customizerPanel">
+    <div class="customizer-header">
+      <h3>Portfolio Settings</h3>
+      <button class="customizer-close-btn" id="customizerClose">&times;</button>
+    </div>
+    <div class="customizer-body">
+      
+      <!-- Theme & Colors -->
+      <div class="customizer-section">
+        <h4>Visual Theme</h4>
+        <div class="color-options">
+          <label>Theme Mode</label>
+          <div class="theme-mode-buttons">
+            <button class="mode-btn active" id="btnThemeDark" data-theme="dark"><i class="fa-solid fa-moon"></i> Dark</button>
+            <button class="mode-btn" id="btnThemeLight" data-theme="light"><i class="fa-solid fa-sun"></i> Light</button>
+          </div>
+        </div>
+        <div class="color-options">
+          <label>Accent Color</label>
+          <div class="accent-picker">
+            <button class="accent-dot accent-indigo active" data-accent="indigo" title="Indigo Violet"></button>
+            <button class="accent-dot accent-emerald" data-accent="emerald" title="Emerald Mint"></button>
+            <button class="accent-dot accent-ocean" data-accent="ocean" title="Ocean Sky"></button>
+            <button class="accent-dot accent-crimson" data-accent="crimson" title="Crimson Cherry"></button>
+            <button class="accent-dot accent-gold" data-accent="gold" title="Royal Gold"></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Basic Info Edit -->
+      <div class="customizer-section">
+        <h4>Personal Details</h4>
+        <div class="form-group">
+          <label for="editName">Full Name</label>
+          <input type="text" id="editName">
+        </div>
+        <div class="form-group">
+          <label for="editTitle">Professional Title</label>
+          <input type="text" id="editTitle">
+        </div>
+        <div class="form-group">
+          <label for="editPhone">Phone Number</label>
+          <input type="text" id="editPhone">
+        </div>
+        <div class="form-group">
+          <label for="editEmail">Email Address</label>
+          <input type="email" id="editEmail">
+        </div>
+        <div class="form-group">
+          <label for="editLocation">Location</label>
+          <input type="text" id="editLocation">
+        </div>
+        <div class="form-group">
+          <label for="editBio">Professional Summary</label>
+          <textarea id="editBio" rows="4"></textarea>
+        </div>
+      </div>
+
+      <!-- Education & Metrics -->
+      <div class="customizer-section">
+        <h4>Key Metrics</h4>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="editMetricEdu">Degree Name</label>
+            <input type="text" id="editMetricEdu">
+          </div>
+          <div class="form-group">
+            <label for="editMetricCgpa">CGPA Value</label>
+            <input type="text" id="editMetricCgpa">
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Connections -->
+      <div class="customizer-section">
+        <h4>Social Profiles</h4>
+        <div class="form-group">
+          <label for="editLinkedin">LinkedIn URL</label>
+          <input type="text" id="editLinkedin">
+        </div>
+        <div class="form-group">
+          <label for="editGithub">GitHub URL</label>
+          <input type="text" id="editGithub">
+        </div>
+      </div>
+
+      <!-- Backup / Reset Data -->
+      <div class="customizer-section">
+        <h4>Configuration Tool</h4>
+        <div class="config-actions">
+          <button class="btn btn-outline btn-block" id="btnExportConfig"><i class="fa-solid fa-download"></i> Backup Details (JSON)</button>
+          <button class="btn btn-outline btn-block" id="btnTriggerConfigImport"><i class="fa-solid fa-upload"></i> Restore Backup (JSON)</button>
+          <input type="file" id="importConfigInput" accept=".json" style="display: none;">
+          <button class="btn btn-danger btn-block" id="btnResetConfig"><i class="fa-solid fa-trash-can"></i> Restore Factory Defaults</button>
+        </div>
+      </div>
+    </div>
+    <div class="customizer-footer">
+      <button class="btn btn-primary btn-block" id="customizerSaveBtn"><i class="fa-solid fa-floppy-disk"></i> Save Changes</button>
+    </div>
+  </div>
+  <div class="overlay" id="customizerOverlay"></div>
+
+  <!-- Add Gallery Item Modal -->
+  <div class="modal" id="galleryModal">
+    <div class="modal-card glass-card">
+      <div class="modal-header">
+        <h3>Add Image to Gallery</h3>
+        <button class="modal-close-btn" id="galleryModalClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="galleryAddForm">
+          <div class="form-group">
+            <label for="galleryImageUpload">Select Image File</label>
+            <div class="upload-dropzone" id="galleryDropzone">
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+              <p>Drag & drop or click to choose image</p>
+              <span class="file-name-display" id="uploadFileName">No file chosen</span>
+              <input type="file" id="galleryImageUpload" accept="image/*" required style="display: none;">
+            </div>
+            <p class="form-help">Images will be compressed client-side to keep page loading fast.</p>
+          </div>
+          <div class="form-group">
+            <label for="galleryImageCaption">Image Caption</label>
+            <input type="text" id="galleryImageCaption" placeholder="E.g., Winner's certificate, Project dashboard, Team photo" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="gallerySubmitBtn"><i class="fa-solid fa-circle-check"></i> Add Photo</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox / Image Zoom Viewer -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-container">
+      <img src="" alt="Zoomed View" class="lightbox-img" id="lightboxImg">
+      <p class="lightbox-caption" id="lightboxCaption">Caption text goes here</p>
+    </div>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
